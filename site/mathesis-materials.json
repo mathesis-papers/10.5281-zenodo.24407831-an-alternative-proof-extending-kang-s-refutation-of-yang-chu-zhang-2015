@@ -1,11 +1,11 @@
 {
-  "schema": "mathesis.materials.v1",
-  "work": "ycz2015-psicm",
-  "version": 2,
-  "repository_url": "https://github.com/mathesis-papers/ycz2015-psicm",
-  "site_url": "https://papers.trureturing.org/ycz2015-psicm/",
   "doi": "10.5281/zenodo.24407832",
   "reading": {},
+  "repository_url": "https://github.com/mathesis-papers/ycz2015-psicm",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/ycz2015-psicm/",
   "slides": [],
-  "visualizations": []
+  "version": 2,
+  "visualizations": [],
+  "work": "ycz2015-psicm"
 }
